@@ -29,13 +29,14 @@ Navigate to the project directory:
 
 Bash
 cd react-redux-ecommerce
-Install the dependencies:
 
+Install the dependencies:
 Bash
 npm install
-Start the development server:
 
+Start the development server:
 Bash
 npm run dev
+
 👨‍💻 Created By
 Muhammad Haroon Khan
