@@ -1,25 +1,41 @@
-# 🛒 ReactStore - Advanced State Management App
+# HaroonStore - React Redux E-Commerce
 
-A modern, responsive E-commerce frontend application built to demonstrate advanced global state management techniques in React. This project seamlessly integrates both **Context API** and **Redux Toolkit** to handle complex user authentication and cart operations.
+A modern, multi-page frontend e-commerce application built to demonstrate advanced global state management and routing in React.
 
-## 🚀 Live Demo
-**[Insert Your Vercel Live Link Here]**
+🔗 **Live Demo:** [https://react-redux-ecommerce-snowy.vercel.app/](https://react-redux-ecommerce-snowy.vercel.app/)
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 * **Frontend Framework:** React.js (Vite)
-* **Global State Management (Auth):** Context API
-* **Global State Management (Cart & Data):** Redux Toolkit (Slices, Store)
-* **API Integration:** `createAsyncThunk` with FakeStore API
-* **Styling:** Custom CSS (Modern Dark Theme, Fully Responsive)
+* **Routing:** React Router DOM
+* **State Management:**
+  * **Redux Toolkit:** Used for Cart state and asynchronous API data fetching (`createAsyncThunk`).
+  * **Context API:** Used for user authentication flow.
+* **Styling:** Custom CSS (Modern Glassmorphism & Premium Dark Theme)
 * **Deployment:** Vercel
 
 ## ✨ Key Features
-1. **User Authentication Flow:** Implemented using React Context API to manage login/logout states efficiently across the component tree without prop drilling.
-2. **Dynamic Product Fetching:** Utilized Redux Toolkit's `createAsyncThunk` to fetch real-time product data from an external API, complete with loading and error states.
-3. **Interactive Shopping Cart:** Managed via a dedicated Redux Slice, allowing users to add products to the cart and remove them dynamically through a custom cart modal.
-4. **Professional UI/UX:** Designed a modern, dark-themed interface with hover animations, a sticky navigation bar, and clean product cards.
+* **Authentication Flow:** Login and logout states managed globally via Context API, restricting access to premium features for guests.
+* **Dynamic Data Fetching:** Real-time product fetching from the FakeStore API using Redux Thunks, complete with loading states.
+* **Cart Functionality:** Add and remove items with a dynamic cart modal managed entirely by Redux slices.
+* **Multi-Page Navigation:** Seamless client-side routing between Shop, About, and Contact pages.
+* **Responsive UI:** Clean interface with hover animations, rounded cards, and a sticky glassmorphism navbar.
 
-## 👨‍💻 Created By
-**Muhammad Haroon Khan** 
-* BSCS Student & Full-Stack Developer
-* [Insert Your LinkedIn URL]
+## 🚀 Local Setup Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Haroonkhan4063/react-redux-ecommerce.git](https://github.com/Haroonkhan4063/react-redux-ecommerce.git)
+Navigate to the project directory:
+
+Bash
+cd react-redux-ecommerce
+Install the dependencies:
+
+Bash
+npm install
+Start the development server:
+
+Bash
+npm run dev
+👨‍💻 Created By
+Muhammad Haroon Khan
